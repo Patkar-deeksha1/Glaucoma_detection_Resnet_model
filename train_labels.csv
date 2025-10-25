@@ -1,0 +1,4 @@
+image_path,label_glaucoma,label_dr,label_amd
+./dataset/drishtiGS/.../Images/normal/drishtiGS_007.png,0,0,0
+./dataset/drishtiGS/.../Images/glaucoma/drishtiGS_001.png,1,0,0
+...,...,...,...
